@@ -81,10 +81,10 @@ if errorlevel 1 (
     pause
     goto :end
 )
-python main.py %*
+python gui_app.py %*
 goto :end
 
 :launch_bundled
-"%_PY%" main.py %*
+"%_PY%" gui_app.py %*
 
 :end

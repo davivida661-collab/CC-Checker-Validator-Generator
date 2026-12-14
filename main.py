@@ -81,6 +81,7 @@ _PROBES = [
     'requests',
     'yaml',
     'tabulate',
+    'customtkinter',
 ]
 
 
@@ -221,6 +222,12 @@ def _setup():
 
 
 _setup()
+
+# GUI mode: launch the graphical interface and exit.
+if "--gui" in sys.argv or "-g" in sys.argv:
+    from gui.app import run
+    run()
+    sys.exit(0)
 
 from fabric.ui import (
     print_banner,
