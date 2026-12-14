@@ -75,7 +75,6 @@ print("  Loading, please wait...", flush=True)
 # bootstrap (offline wheelhouse first, PyPI as fallback).
 from fabric import align_interpreter
 align_interpreter()
-
 _PROBES = [
     'rich',
     'cryptography',
@@ -223,7 +222,6 @@ def _setup():
 
 _setup()
 
-from fabric import linkup
 from fabric.ui import (
     print_banner,
     print_info,
@@ -258,7 +256,6 @@ MENU_ITEMS = [('1', '🎴', 'Generate Cards', 'Luhn-valid test numbers by brand/
  ('0', '🚪', 'Exit', 'Close application')]
 
 
-@linkup
 def main():
     print_banner()
 
